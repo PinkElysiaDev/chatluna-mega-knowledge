@@ -18,7 +18,7 @@
     "./package.json": "./package.json"
   },
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "chatbot",
     "koishi",
